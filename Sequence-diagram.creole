@@ -1,4 +1,0 @@
-[sequenceDiagram]
-
-
-<img width="377" alt="Sequence diagram" src="https://github.com/LiorZadah1/finalProject-frontEnd/assets/127761096/9913e2dd-9c0b-4b85-bd99-f92d71b5a85a">
